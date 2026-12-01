@@ -6,23 +6,23 @@
     ],
     "personas": 8,
     "dias": 1,
-    "tareas_total": 23,
-    "tareas_elegibles": 16,
-    "tareas_excepcion": 7,
-    "horas_totales": 5.3,
+    "tareas_total": 25,
+    "tareas_elegibles": 19,
+    "tareas_excepcion": 6,
+    "horas_totales": 7.33,
     "umbral_pallet_cajas_por_ubic": 60.0,
     "modelo_estandar": {
-      "a": -1.4347,
-      "b": 0.03907,
-      "c": 9.0276,
-      "r2": 0.458,
+      "a": 0.92,
+      "b": 0.02192,
+      "c": 8.3402,
+      "r2": 0.618,
       "operarios_eval": 8,
-      "tareas_eval": 16,
+      "tareas_eval": 19,
       "formula": "t_estandar(min) = a + b*unidades + c*visitas",
       "nota": "100% = promedio de la operacion. Limitacion: sobreestima tareas muy cortas (eficiencias extremas con muchas tareas chicas).",
       "rango_efic_persona": [
-        62.2,
-        388.6
+        70.4,
+        399.3
       ]
     },
     "cobertura": {
@@ -45,53 +45,53 @@
   },
   "comparativo": {
     "metodo_jefes_global": {
-      "cajas_hr": 338.97,
-      "horas": 5.301,
-      "tareas": 16,
+      "cajas_hr": 343.4,
+      "horas": 7.327,
+      "tareas": 19,
       "nota": "Forma actual de los jefes: cuenta toda caja por igual (los pallets completos inflan la tasa)."
     },
     "metodo_nuevo": {
       "detalle_pick": {
-        "cajas_hr": 193.67,
-        "horas": 2.194,
-        "tareas": 6,
-        "pct_horas": 41.4
+        "cajas_hr": 177.34,
+        "horas": 3.378,
+        "tareas": 7,
+        "pct_horas": 46.1
       },
       "pallet_move": {
-        "pallets_hr": 4.51,
-        "cajas_hr": 441.59,
-        "horas": 3.107,
-        "tareas": 10,
-        "pct_horas": 58.6
+        "pallets_hr": 5.06,
+        "cajas_hr": 485.45,
+        "horas": 3.949,
+        "tareas": 12,
+        "pct_horas": 53.9
       },
       "nota": "Normaliza la unidad de medida (estandar 3PL/WMS): el picking de detalle se mide en cajas/h REAL (sin distorsion de pallets) y el movimiento de pallet en pallets/h (1 pallet = 1 ubicacion)."
     }
   },
   "mix": {
-    "cajas_sueltas": 425.0,
-    "cajas_equiv_pallet": 1372.0,
-    "total_equiv": 1797.0,
-    "pct_cajas": 23.7,
-    "pct_pallets": 76.3,
-    "pallets": 14.0
+    "cajas_sueltas": 599.0,
+    "cajas_equiv_pallet": 1917.0,
+    "total_equiv": 2516.0,
+    "pct_cajas": 23.8,
+    "pct_pallets": 76.2,
+    "pallets": 20.0
   },
   "por_familia": [
     {
       "familia": "HPC",
-      "cajas_sueltas": 390.0,
-      "cajas": 1187.0,
-      "pct": 91.8
+      "cajas_sueltas": 564.0,
+      "cajas": 1602.0,
+      "pct": 94.2
     },
     {
       "familia": "DETERGENTES",
       "cajas_sueltas": 35.0,
       "cajas": 35.0,
-      "pct": 8.2
+      "pct": 5.8
     },
     {
       "familia": "AEROSOLES",
       "cajas_sueltas": 0.0,
-      "cajas": 430.0,
+      "cajas": 734.0,
       "pct": 0.0
     },
     {
@@ -107,7 +107,7 @@
       "turno": "1° TURNO",
       "familia": "AEROSOLES",
       "cajas_sueltas": 0.0,
-      "cajas": 430.0
+      "cajas": 734.0
     },
     {
       "dia": "2026-12-01",
@@ -127,8 +127,8 @@
       "dia": "2026-12-01",
       "turno": "1° TURNO",
       "familia": "HPC",
-      "cajas_sueltas": 390.0,
-      "cajas": 1187.0
+      "cajas_sueltas": 564.0,
+      "cajas": 1602.0
     }
   ],
   "celdas": [
@@ -147,28 +147,47 @@
       "peso_tn": 1.493,
       "ubicaciones": 8.0,
       "detalle": 8.0,
-      "t_std_min": 78.4,
+      "t_std_min": 77.09,
       "t_real_min": 109.55,
-      "efic": 71.6
+      "efic": 70.4
+    },
+    {
+      "usuario": "ACARRIONA",
+      "dia": "2026-12-01",
+      "cargo": "OPERARIO ALMACEN UNILEVER",
+      "turno": "1° TURNO",
+      "horas": 1.754,
+      "tareas": 3,
+      "cajas": 330.0,
+      "cajas_sueltas": 174.0,
+      "pallets": 2.0,
+      "unidades_productivas": 176.0,
+      "volumen_m3": 4.462,
+      "peso_tn": 2.186,
+      "ubicaciones": 10.0,
+      "detalle": 10.0,
+      "t_std_min": 93.4,
+      "t_real_min": 105.22,
+      "efic": 88.8
     },
     {
       "usuario": "JVEGAR",
       "dia": "2026-12-01",
       "cargo": "(SIN CARGO)",
       "turno": "1° TURNO",
-      "horas": 1.123,
-      "tareas": 3,
-      "cajas": 544.0,
+      "horas": 1.711,
+      "tareas": 4,
+      "cajas": 785.0,
       "cajas_sueltas": 114.0,
-      "pallets": 2.0,
-      "unidades_productivas": 116.0,
-      "volumen_m3": 3.616,
-      "peso_tn": 1.522,
-      "ubicaciones": 8.0,
-      "detalle": 8.0,
-      "t_std_min": 89.17,
-      "t_real_min": 67.4,
-      "efic": 132.3
+      "pallets": 5.0,
+      "unidades_productivas": 119.0,
+      "volumen_m3": 5.324,
+      "peso_tn": 2.158,
+      "ubicaciones": 11.0,
+      "detalle": 11.0,
+      "t_std_min": 112.63,
+      "t_real_min": 102.65,
+      "efic": 109.7
     },
     {
       "usuario": "AMIRANDAT",
@@ -185,28 +204,9 @@
       "peso_tn": 0.633,
       "ubicaciones": 3.0,
       "detalle": 3.0,
-      "t_std_min": 34.44,
+      "t_std_min": 30.87,
       "t_real_min": 40.17,
-      "efic": 85.7
-    },
-    {
-      "usuario": "ACARRIONA",
-      "dia": "2026-12-01",
-      "cargo": "OPERARIO ALMACEN UNILEVER",
-      "turno": "1° TURNO",
-      "horas": 0.57,
-      "tareas": 2,
-      "cajas": 156.0,
-      "cajas_sueltas": 0.0,
-      "pallets": 2.0,
-      "unidades_productivas": 2.0,
-      "volumen_m3": 2.52,
-      "peso_tn": 1.119,
-      "ubicaciones": 2.0,
-      "detalle": 2.0,
-      "t_std_min": 21.28,
-      "t_real_min": 34.22,
-      "efic": 62.2
+      "efic": 76.9
     },
     {
       "usuario": "YCASO",
@@ -223,9 +223,9 @@
       "peso_tn": 0.469,
       "ubicaciones": 4.0,
       "detalle": 5.0,
-      "t_std_min": 40.58,
+      "t_std_min": 37.59,
       "t_real_min": 32.92,
-      "efic": 123.3
+      "efic": 114.2
     },
     {
       "usuario": "WTASAYCOG",
@@ -242,9 +242,28 @@
       "peso_tn": 0.674,
       "ubicaciones": 2.0,
       "detalle": 2.0,
-      "t_std_min": 22.26,
+      "t_std_min": 22.49,
       "t_real_min": 24.98,
-      "efic": 89.1
+      "efic": 90.0
+    },
+    {
+      "usuario": "GBAUTISTAT",
+      "dia": "2026-12-01",
+      "cargo": "OPERARIO ALMACEN UNILEVER",
+      "turno": "1° TURNO",
+      "horas": 0.31,
+      "tareas": 2,
+      "cajas": 379.0,
+      "cajas_sueltas": 0.0,
+      "pallets": 4.0,
+      "unidades_productivas": 4.0,
+      "volumen_m3": 2.359,
+      "peso_tn": 0.922,
+      "ubicaciones": 4.0,
+      "detalle": 4.0,
+      "t_std_min": 43.51,
+      "t_real_min": 18.6,
+      "efic": 233.9
     },
     {
       "usuario": "RGUIZADOL",
@@ -261,28 +280,9 @@
       "peso_tn": 1.147,
       "ubicaciones": 2.0,
       "detalle": 2.0,
-      "t_std_min": 21.44,
+      "t_std_min": 22.03,
       "t_real_min": 5.52,
-      "efic": 388.6
-    },
-    {
-      "usuario": "GBAUTISTAT",
-      "dia": "2026-12-01",
-      "cargo": "OPERARIO ALMACEN UNILEVER",
-      "turno": "1° TURNO",
-      "horas": 0.056,
-      "tareas": 1,
-      "cajas": 75.0,
-      "cajas_sueltas": 0.0,
-      "pallets": 1.0,
-      "unidades_productivas": 1.0,
-      "volumen_m3": 1.263,
-      "peso_tn": 0.556,
-      "ubicaciones": 1.0,
-      "detalle": 1.0,
-      "t_std_min": 10.52,
-      "t_real_min": 3.33,
-      "efic": 315.7
+      "efic": 399.3
     }
   ]
 }
