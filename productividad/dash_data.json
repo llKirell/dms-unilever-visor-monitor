@@ -6,23 +6,23 @@
     ],
     "personas": 9,
     "dias": 1,
-    "tareas_total": 31,
-    "tareas_elegibles": 30,
+    "tareas_total": 32,
+    "tareas_elegibles": 31,
     "tareas_excepcion": 1,
-    "horas_totales": 12.77,
+    "horas_totales": 13.57,
     "umbral_pallet_cajas_por_ubic": 60.0,
     "modelo_estandar": {
-      "a": 4.0169,
-      "b": 0.05995,
-      "c": 3.8809,
-      "r2": 0.729,
+      "a": 6.5505,
+      "b": 0.05612,
+      "c": 3.0826,
+      "r2": 0.649,
       "operarios_eval": 9,
-      "tareas_eval": 30,
+      "tareas_eval": 31,
       "formula": "t_estandar(min) = a + b*unidades + c*visitas",
       "nota": "100% = promedio de la operacion. Limitacion: sobreestima tareas muy cortas (eficiencias extremas con muchas tareas chicas).",
       "rango_efic_persona": [
-        73.9,
-        248.8
+        71.4,
+        251.1
       ]
     },
     "cobertura": {
@@ -45,60 +45,60 @@
   },
   "comparativo": {
     "metodo_jefes_global": {
-      "cajas_hr": 235.21,
-      "horas": 12.772,
-      "tareas": 30,
+      "cajas_hr": 235.75,
+      "horas": 13.569,
+      "tareas": 31,
       "nota": "Forma actual de los jefes: cuenta toda caja por igual (los pallets completos inflan la tasa)."
     },
     "metodo_nuevo": {
       "detalle_pick": {
-        "cajas_hr": 123.2,
-        "horas": 8.823,
-        "tareas": 18,
-        "pct_horas": 69.1
+        "cajas_hr": 133.26,
+        "horas": 9.621,
+        "tareas": 19,
+        "pct_horas": 70.9
       },
       "pallet_move": {
         "pallets_hr": 5.06,
         "cajas_hr": 485.45,
         "horas": 3.949,
         "tareas": 12,
-        "pct_horas": 30.9
+        "pct_horas": 29.1
       },
       "nota": "Normaliza la unidad de medida (estandar 3PL/WMS): el picking de detalle se mide en cajas/h REAL (sin distorsion de pallets) y el movimiento de pallet en pallets/h (1 pallet = 1 ubicacion)."
     }
   },
   "mix": {
-    "cajas_sueltas": 1087.0,
+    "cajas_sueltas": 1282.0,
     "cajas_equiv_pallet": 1917.0,
-    "total_equiv": 3004.0,
-    "pct_cajas": 36.2,
-    "pct_pallets": 63.8,
+    "total_equiv": 3199.0,
+    "pct_cajas": 40.1,
+    "pct_pallets": 59.9,
     "pallets": 20.0
   },
   "por_familia": [
     {
       "familia": "HPC",
-      "cajas_sueltas": 796.0,
-      "cajas": 1834.0,
-      "pct": 73.2
+      "cajas_sueltas": 991.0,
+      "cajas": 2029.0,
+      "pct": 77.3
     },
     {
       "familia": "AEROSOLES",
       "cajas_sueltas": 161.0,
       "cajas": 895.0,
-      "pct": 14.8
+      "pct": 12.6
     },
     {
       "familia": "HC",
       "cajas_sueltas": 94.0,
       "cajas": 239.0,
-      "pct": 8.6
+      "pct": 7.3
     },
     {
       "familia": "DETERGENTES",
       "cajas_sueltas": 36.0,
       "cajas": 36.0,
-      "pct": 3.3
+      "pct": 2.8
     }
   ],
   "familias": [
@@ -150,6 +150,13 @@
       "familia": "HC",
       "cajas_sueltas": 20.0,
       "cajas": 20.0
+    },
+    {
+      "dia": "2026-12-01",
+      "turno": "2° TURNO",
+      "familia": "HPC",
+      "cajas_sueltas": 195.0,
+      "cajas": 195.0
     }
   ],
   "celdas": [
@@ -168,9 +175,9 @@
       "peso_tn": 1.56,
       "ubicaciones": 16.0,
       "detalle": 16.0,
-      "t_std_min": 105.56,
+      "t_std_min": 106.75,
       "t_real_min": 134.03,
-      "efic": 78.8
+      "efic": 79.6
     },
     {
       "usuario": "ACARRIONA",
@@ -187,9 +194,9 @@
       "peso_tn": 2.369,
       "ubicaciones": 15.0,
       "detalle": 15.0,
-      "t_std_min": 94.96,
+      "t_std_min": 91.8,
       "t_real_min": 128.57,
-      "efic": 73.9
+      "efic": 71.4
     },
     {
       "usuario": "JVEGAR",
@@ -206,9 +213,9 @@
       "peso_tn": 2.259,
       "ubicaciones": 16.0,
       "detalle": 16.0,
-      "t_std_min": 134.04,
+      "t_std_min": 133.41,
       "t_real_min": 120.47,
-      "efic": 111.3
+      "efic": 110.7
     },
     {
       "usuario": "WTASAYCOG",
@@ -225,9 +232,9 @@
       "peso_tn": 1.695,
       "ubicaciones": 23.0,
       "detalle": 23.0,
-      "t_std_min": 128.23,
+      "t_std_min": 118.54,
       "t_real_min": 110.9,
-      "efic": 115.6
+      "efic": 106.9
     },
     {
       "usuario": "AMIRANDAT",
@@ -244,9 +251,28 @@
       "peso_tn": 1.521,
       "ubicaciones": 16.0,
       "detalle": 15.0,
-      "t_std_min": 88.05,
+      "t_std_min": 79.2,
       "t_real_min": 109.88,
-      "efic": 80.1
+      "efic": 72.1
+    },
+    {
+      "usuario": "RGUIZADOL",
+      "dia": "2026-12-01",
+      "cargo": "OPERARIO ALMACEN UNILEVER",
+      "turno": "2° TURNO",
+      "horas": 1.412,
+      "tareas": 5,
+      "cajas": 377.0,
+      "cajas_sueltas": 217.0,
+      "pallets": 2.0,
+      "unidades_productivas": 219.0,
+      "volumen_m3": 4.715,
+      "peso_tn": 2.172,
+      "ubicaciones": 31.0,
+      "detalle": 32.0,
+      "t_std_min": 149.47,
+      "t_real_min": 84.72,
+      "efic": 176.4
     },
     {
       "usuario": "DVILLALOBOSM",
@@ -263,28 +289,9 @@
       "peso_tn": 0.236,
       "ubicaciones": 15.0,
       "detalle": 16.0,
-      "t_std_min": 70.92,
+      "t_std_min": 60.93,
       "t_real_min": 74.08,
-      "efic": 95.7
-    },
-    {
-      "usuario": "RGUIZADOL",
-      "dia": "2026-12-01",
-      "cargo": "OPERARIO ALMACEN UNILEVER",
-      "turno": "1° TURNO",
-      "horas": 0.614,
-      "tareas": 4,
-      "cajas": 182.0,
-      "cajas_sueltas": 22.0,
-      "pallets": 2.0,
-      "unidades_productivas": 24.0,
-      "volumen_m3": 2.838,
-      "peso_tn": 1.289,
-      "ubicaciones": 11.0,
-      "detalle": 12.0,
-      "t_std_min": 69.67,
-      "t_real_min": 36.85,
-      "efic": 189.1
+      "efic": 82.2
     },
     {
       "usuario": "YCASO",
@@ -301,9 +308,9 @@
       "peso_tn": 0.469,
       "ubicaciones": 4.0,
       "detalle": 5.0,
-      "t_std_min": 28.59,
+      "t_std_min": 27.36,
       "t_real_min": 32.92,
-      "efic": 86.9
+      "efic": 83.1
     },
     {
       "usuario": "GBAUTISTAT",
@@ -320,9 +327,9 @@
       "peso_tn": 0.922,
       "ubicaciones": 4.0,
       "detalle": 4.0,
-      "t_std_min": 46.28,
+      "t_std_min": 46.7,
       "t_real_min": 18.6,
-      "efic": 248.8
+      "efic": 251.1
     }
   ]
 }
