@@ -6,23 +6,23 @@
     ],
     "personas": 37,
     "dias": 6,
-    "tareas_total": 877,
-    "tareas_elegibles": 833,
+    "tareas_total": 884,
+    "tareas_elegibles": 840,
     "tareas_excepcion": 44,
-    "horas_totales": 528.46,
+    "horas_totales": 533.65,
     "umbral_pallet_cajas_por_ubic": 60.0,
     "modelo_estandar": {
-      "a": 9.9168,
-      "b": 0.04868,
-      "c": 3.3394,
-      "r2": 0.387,
+      "a": 9.9012,
+      "b": 0.04854,
+      "c": 3.3586,
+      "r2": 0.389,
       "operarios_eval": 37,
-      "tareas_eval": 833,
+      "tareas_eval": 840,
       "formula": "t_estandar(min) = a + b*unidades + c*visitas",
       "nota": "100% = promedio de la operacion. Limitacion: sobreestima tareas muy cortas (eficiencias extremas con muchas tareas chicas).",
       "rango_efic_persona": [
-        34.2,
-        1264.8
+        34.3,
+        1263.3
       ]
     },
     "cobertura": {
@@ -32,67 +32,67 @@
       "n_articulos_sin_factor": 0
     },
     "flujo": {
-      "lineas_flujo": 9083,
-      "lineas_cj": 8766,
-      "lineas_pallet": 317,
-      "pallets_completos": 392.0,
-      "cajas_sueltas": 161077.0,
-      "cajas_eq_total": 212756.0,
-      "pct_pallet": 24.3,
-      "cruce_pct": 70.5,
+      "lineas_flujo": 9108,
+      "lineas_cj": 8779,
+      "lineas_pallet": 329,
+      "pallets_completos": 409.0,
+      "cajas_sueltas": 162394.0,
+      "cajas_eq_total": 216141.0,
+      "pct_pallet": 24.9,
+      "cruce_pct": 71.9,
       "n_articulos_sin_factor": 0
     }
   },
   "comparativo": {
     "metodo_jefes_global": {
-      "cajas_hr": 273.3,
-      "horas": 528.463,
-      "tareas": 833,
+      "cajas_hr": 271.75,
+      "horas": 533.652,
+      "tareas": 840,
       "nota": "Forma actual de los jefes: cuenta toda caja por igual (los pallets completos inflan la tasa)."
     },
     "metodo_nuevo": {
       "detalle_pick": {
-        "cajas_hr": 166.28,
-        "horas": 396.393,
-        "tareas": 479,
-        "pct_horas": 75.0
+        "cajas_hr": 165.37,
+        "horas": 401.489,
+        "tareas": 485,
+        "pct_horas": 75.2
       },
       "pallet_move": {
-        "pallets_hr": 4.29,
-        "cajas_hr": 594.52,
-        "horas": 132.071,
-        "tareas": 354,
-        "pct_horas": 25.0
+        "pallets_hr": 4.3,
+        "cajas_hr": 594.91,
+        "horas": 132.163,
+        "tareas": 355,
+        "pct_horas": 24.8
       },
       "nota": "Normaliza la unidad de medida (estandar 3PL/WMS): el picking de detalle se mide en cajas/h REAL (sin distorsion de pallets) y el movimiento de pallet en pallets/h (1 pallet = 1 ubicacion)."
     }
   },
   "mix": {
-    "cajas_sueltas": 98160.0,
-    "cajas_equiv_pallet": 46271.0,
-    "total_equiv": 144431.0,
-    "pct_cajas": 68.0,
-    "pct_pallets": 32.0,
-    "pallets": 329.0
+    "cajas_sueltas": 99786.0,
+    "cajas_equiv_pallet": 45233.0,
+    "total_equiv": 145019.0,
+    "pct_cajas": 68.8,
+    "pct_pallets": 31.2,
+    "pallets": 330.0
   },
   "por_familia": [
     {
       "familia": "HPC",
-      "cajas_sueltas": 72358.0,
-      "cajas": 99152.0,
-      "pct": 73.7
+      "cajas_sueltas": 73334.0,
+      "cajas": 99740.0,
+      "pct": 73.5
     },
     {
       "familia": "AEROSOLES",
-      "cajas_sueltas": 21031.0,
+      "cajas_sueltas": 21681.0,
       "cajas": 34954.0,
-      "pct": 21.4
+      "pct": 21.7
     },
     {
       "familia": "HC",
       "cajas_sueltas": 3227.0,
       "cajas": 6881.0,
-      "pct": 3.3
+      "pct": 3.2
     },
     {
       "familia": "FOODS",
@@ -392,7 +392,7 @@
       "dia": "2026-12-05",
       "turno": "1° TURNO",
       "familia": "AEROSOLES",
-      "cajas_sueltas": 1565.0,
+      "cajas_sueltas": 2215.0,
       "cajas": 8211.0
     },
     {
@@ -413,7 +413,7 @@
       "dia": "2026-12-05",
       "turno": "1° TURNO",
       "familia": "HPC",
-      "cajas_sueltas": 4092.0,
+      "cajas_sueltas": 4587.0,
       "cajas": 6499.0
     },
     {
@@ -448,8 +448,8 @@
       "dia": "2026-12-06",
       "turno": "3° TURNO",
       "familia": "HPC",
-      "cajas_sueltas": 6805.0,
-      "cajas": 11861.0
+      "cajas_sueltas": 7286.0,
+      "cajas": 12449.0
     }
   ],
   "celdas": [
@@ -468,9 +468,9 @@
       "peso_tn": 10.251,
       "ubicaciones": 94.0,
       "detalle": 90.0,
-      "t_std_min": 636.85,
+      "t_std_min": 637.95,
       "t_real_min": 845.73,
-      "efic": 75.3
+      "efic": 75.4
     },
     {
       "usuario": "RGUIZADOL",
@@ -487,9 +487,9 @@
       "peso_tn": 4.039,
       "ubicaciones": 58.0,
       "detalle": 58.0,
-      "t_std_min": 351.51,
+      "t_std_min": 352.26,
       "t_real_min": 705.5,
-      "efic": 49.8
+      "efic": 49.9
     },
     {
       "usuario": "JCHAVARRIM",
@@ -506,9 +506,9 @@
       "peso_tn": 5.335,
       "ubicaciones": 79.0,
       "detalle": 82.0,
-      "t_std_min": 410.26,
+      "t_std_min": 411.47,
       "t_real_min": 601.47,
-      "efic": 68.2
+      "efic": 68.4
     },
     {
       "usuario": "AADRIANOM",
@@ -525,9 +525,9 @@
       "peso_tn": 4.853,
       "ubicaciones": 51.0,
       "detalle": 49.0,
-      "t_std_min": 304.59,
+      "t_std_min": 305.3,
       "t_real_min": 566.82,
-      "efic": 53.7
+      "efic": 53.9
     },
     {
       "usuario": "CJAIMEH",
@@ -544,9 +544,9 @@
       "peso_tn": 7.484,
       "ubicaciones": 50.0,
       "detalle": 50.0,
-      "t_std_min": 349.23,
+      "t_std_min": 349.8,
       "t_real_min": 547.8,
-      "efic": 63.8
+      "efic": 63.9
     },
     {
       "usuario": "JCHILINGANOA",
@@ -563,7 +563,7 @@
       "peso_tn": 1.52,
       "ubicaciones": 24.0,
       "detalle": 22.0,
-      "t_std_min": 120.33,
+      "t_std_min": 120.7,
       "t_real_min": 530.98,
       "efic": 22.7
     },
@@ -582,9 +582,9 @@
       "peso_tn": 3.649,
       "ubicaciones": 72.0,
       "detalle": 75.0,
-      "t_std_min": 347.85,
+      "t_std_min": 348.99,
       "t_real_min": 509.55,
-      "efic": 68.3
+      "efic": 68.5
     },
     {
       "usuario": "JESPINOZAH",
@@ -601,9 +601,9 @@
       "peso_tn": 3.979,
       "ubicaciones": 68.0,
       "detalle": 73.0,
-      "t_std_min": 370.9,
+      "t_std_min": 371.91,
       "t_real_min": 481.58,
-      "efic": 77.0
+      "efic": 77.2
     },
     {
       "usuario": "EGUTIERREZA",
@@ -620,9 +620,9 @@
       "peso_tn": 10.024,
       "ubicaciones": 70.0,
       "detalle": 72.0,
-      "t_std_min": 486.93,
+      "t_std_min": 487.74,
       "t_real_min": 461.55,
-      "efic": 105.5
+      "efic": 105.7
     },
     {
       "usuario": "AADRIANOM",
@@ -639,9 +639,9 @@
       "peso_tn": 2.934,
       "ubicaciones": 64.0,
       "detalle": 69.0,
-      "t_std_min": 325.52,
+      "t_std_min": 326.49,
       "t_real_min": 446.3,
-      "efic": 72.9
+      "efic": 73.2
     },
     {
       "usuario": "JGARCIAV",
@@ -658,9 +658,9 @@
       "peso_tn": 4.821,
       "ubicaciones": 73.0,
       "detalle": 74.0,
-      "t_std_min": 385.89,
+      "t_std_min": 387.0,
       "t_real_min": 445.42,
-      "efic": 86.6
+      "efic": 86.9
     },
     {
       "usuario": "JCONTRERASC",
@@ -677,9 +677,9 @@
       "peso_tn": 4.686,
       "ubicaciones": 46.0,
       "detalle": 48.0,
-      "t_std_min": 320.38,
+      "t_std_min": 320.88,
       "t_real_min": 442.43,
-      "efic": 72.4
+      "efic": 72.5
     },
     {
       "usuario": "JGARCIAV",
@@ -696,9 +696,9 @@
       "peso_tn": 3.753,
       "ubicaciones": 70.0,
       "detalle": 70.0,
-      "t_std_min": 398.55,
+      "t_std_min": 399.5,
       "t_real_min": 440.22,
-      "efic": 90.5
+      "efic": 90.8
     },
     {
       "usuario": "SSALAZARC",
@@ -715,9 +715,9 @@
       "peso_tn": 4.799,
       "ubicaciones": 85.0,
       "detalle": 84.0,
-      "t_std_min": 421.94,
+      "t_std_min": 423.28,
       "t_real_min": 438.38,
-      "efic": 96.2
+      "efic": 96.6
     },
     {
       "usuario": "JSULCAS",
@@ -734,9 +734,9 @@
       "peso_tn": 3.909,
       "ubicaciones": 88.0,
       "detalle": 106.0,
-      "t_std_min": 413.81,
+      "t_std_min": 415.25,
       "t_real_min": 433.48,
-      "efic": 95.5
+      "efic": 95.8
     },
     {
       "usuario": "JSULCAS",
@@ -753,9 +753,9 @@
       "peso_tn": 2.783,
       "ubicaciones": 69.0,
       "detalle": 69.0,
-      "t_std_min": 314.03,
+      "t_std_min": 315.18,
       "t_real_min": 433.47,
-      "efic": 72.4
+      "efic": 72.7
     },
     {
       "usuario": "JBARRIENTOSA",
@@ -772,9 +772,9 @@
       "peso_tn": 3.235,
       "ubicaciones": 50.0,
       "detalle": 50.0,
-      "t_std_min": 284.51,
+      "t_std_min": 285.2,
       "t_real_min": 429.7,
-      "efic": 66.2
+      "efic": 66.4
     },
     {
       "usuario": "AMIRANDAT",
@@ -791,9 +791,9 @@
       "peso_tn": 4.496,
       "ubicaciones": 103.0,
       "detalle": 105.0,
-      "t_std_min": 469.57,
+      "t_std_min": 471.26,
       "t_real_min": 428.6,
-      "efic": 109.6
+      "efic": 110.0
     },
     {
       "usuario": "MHUAMANI",
@@ -810,9 +810,9 @@
       "peso_tn": 4.1,
       "ubicaciones": 27.0,
       "detalle": 28.0,
-      "t_std_min": 203.21,
+      "t_std_min": 203.48,
       "t_real_min": 421.32,
-      "efic": 48.2
+      "efic": 48.3
     },
     {
       "usuario": "MBELLIDOO",
@@ -829,9 +829,9 @@
       "peso_tn": 6.023,
       "ubicaciones": 60.0,
       "detalle": 60.0,
-      "t_std_min": 392.91,
+      "t_std_min": 393.63,
       "t_real_min": 417.28,
-      "efic": 94.2
+      "efic": 94.3
     },
     {
       "usuario": "AADRIANOM",
@@ -848,9 +848,9 @@
       "peso_tn": 4.534,
       "ubicaciones": 55.0,
       "detalle": 53.0,
-      "t_std_min": 363.33,
+      "t_std_min": 363.97,
       "t_real_min": 413.07,
-      "efic": 88.0
+      "efic": 88.1
     },
     {
       "usuario": "JCHAVARRIM",
@@ -867,7 +867,7 @@
       "peso_tn": 4.718,
       "ubicaciones": 26.0,
       "detalle": 27.0,
-      "t_std_min": 271.45,
+      "t_std_min": 271.53,
       "t_real_min": 408.75,
       "efic": 66.4
     },
@@ -886,9 +886,9 @@
       "peso_tn": 4.388,
       "ubicaciones": 54.0,
       "detalle": 54.0,
-      "t_std_min": 338.43,
+      "t_std_min": 339.11,
       "t_real_min": 408.63,
-      "efic": 82.8
+      "efic": 83.0
     },
     {
       "usuario": "IDELGADOJ",
@@ -905,9 +905,9 @@
       "peso_tn": 6.312,
       "ubicaciones": 74.0,
       "detalle": 83.0,
-      "t_std_min": 390.45,
+      "t_std_min": 391.58,
       "t_real_min": 407.47,
-      "efic": 95.8
+      "efic": 96.1
     },
     {
       "usuario": "MBELLIDOO",
@@ -924,9 +924,9 @@
       "peso_tn": 2.185,
       "ubicaciones": 47.0,
       "detalle": 47.0,
-      "t_std_min": 239.85,
+      "t_std_min": 240.56,
       "t_real_min": 402.45,
-      "efic": 59.6
+      "efic": 59.8
     },
     {
       "usuario": "LQUEVEDOR",
@@ -943,9 +943,9 @@
       "peso_tn": 2.488,
       "ubicaciones": 43.0,
       "detalle": 45.0,
-      "t_std_min": 238.14,
+      "t_std_min": 238.78,
       "t_real_min": 398.62,
-      "efic": 59.7
+      "efic": 59.9
     },
     {
       "usuario": "JBARRIENTOSA",
@@ -962,9 +962,9 @@
       "peso_tn": 4.508,
       "ubicaciones": 89.0,
       "detalle": 92.0,
-      "t_std_min": 431.38,
+      "t_std_min": 432.78,
       "t_real_min": 398.48,
-      "efic": 108.3
+      "efic": 108.6
     },
     {
       "usuario": "LQUEVEDOR",
@@ -981,9 +981,9 @@
       "peso_tn": 3.035,
       "ubicaciones": 41.0,
       "detalle": 43.0,
-      "t_std_min": 229.01,
+      "t_std_min": 229.58,
       "t_real_min": 396.33,
-      "efic": 57.8
+      "efic": 57.9
     },
     {
       "usuario": "MHUAMANI",
@@ -1000,9 +1000,28 @@
       "peso_tn": 2.333,
       "ubicaciones": 45.0,
       "detalle": 46.0,
-      "t_std_min": 260.46,
+      "t_std_min": 261.08,
       "t_real_min": 389.52,
-      "efic": 66.9
+      "efic": 67.0
+    },
+    {
+      "usuario": "IDELGADOJ",
+      "dia": "2026-12-06",
+      "cargo": "OPERARIO ALMACEN UNILEVER",
+      "turno": "3° TURNO",
+      "horas": 6.359,
+      "tareas": 8,
+      "cajas": 878.0,
+      "cajas_sueltas": 694.0,
+      "pallets": 3.0,
+      "unidades_productivas": 697.0,
+      "volumen_m3": 8.617,
+      "peso_tn": 3.95,
+      "ubicaciones": 71.0,
+      "detalle": 75.0,
+      "t_std_min": 360.29,
+      "t_real_min": 381.55,
+      "efic": 94.4
     },
     {
       "usuario": "JCHAVARRIM",
@@ -1019,9 +1038,9 @@
       "peso_tn": 3.8,
       "ubicaciones": 60.0,
       "detalle": 68.0,
-      "t_std_min": 317.47,
+      "t_std_min": 318.35,
       "t_real_min": 377.25,
-      "efic": 84.2
+      "efic": 84.4
     },
     {
       "usuario": "CJAIMEH",
@@ -1038,7 +1057,7 @@
       "peso_tn": 20.157,
       "ubicaciones": 53.0,
       "detalle": 57.0,
-      "t_std_min": 740.49,
+      "t_std_min": 740.22,
       "t_real_min": 365.95,
       "efic": 202.3
     },
@@ -1057,9 +1076,28 @@
       "peso_tn": 1.365,
       "ubicaciones": 33.0,
       "detalle": 33.0,
-      "t_std_min": 164.6,
+      "t_std_min": 165.1,
       "t_real_min": 343.63,
-      "efic": 47.9
+      "efic": 48.0
+    },
+    {
+      "usuario": "JSULCAS",
+      "dia": "2026-12-06",
+      "cargo": "OPERARIO ALMACEN UNILEVER",
+      "turno": "3° TURNO",
+      "horas": 5.675,
+      "tareas": 7,
+      "cajas": 660.0,
+      "cajas_sueltas": 575.0,
+      "pallets": 1.0,
+      "unidades_productivas": 576.0,
+      "volumen_m3": 6.05,
+      "peso_tn": 2.869,
+      "ubicaciones": 82.0,
+      "detalle": 93.0,
+      "t_std_min": 376.75,
+      "t_real_min": 340.5,
+      "efic": 110.6
     },
     {
       "usuario": "JESPINOZAH",
@@ -1076,9 +1114,9 @@
       "peso_tn": 4.945,
       "ubicaciones": 55.0,
       "detalle": 61.0,
-      "t_std_min": 333.28,
+      "t_std_min": 334.02,
       "t_real_min": 339.27,
-      "efic": 98.2
+      "efic": 98.5
     },
     {
       "usuario": "CSEMPERT",
@@ -1095,9 +1133,66 @@
       "peso_tn": 5.323,
       "ubicaciones": 39.0,
       "detalle": 42.0,
-      "t_std_min": 281.25,
+      "t_std_min": 281.69,
       "t_real_min": 338.32,
-      "efic": 83.1
+      "efic": 83.3
+    },
+    {
+      "usuario": "JCHAVARRIM",
+      "dia": "2026-12-06",
+      "cargo": "OPERARIO ALMACEN UNILEVER",
+      "turno": "3° TURNO",
+      "horas": 5.304,
+      "tareas": 8,
+      "cajas": 888.0,
+      "cajas_sueltas": 888.0,
+      "pallets": 0.0,
+      "unidades_productivas": 888.0,
+      "volumen_m3": 11.044,
+      "peso_tn": 5.588,
+      "ubicaciones": 29.0,
+      "detalle": 29.0,
+      "t_std_min": 219.71,
+      "t_real_min": 318.27,
+      "efic": 69.0
+    },
+    {
+      "usuario": "JBARRIENTOSA",
+      "dia": "2026-12-06",
+      "cargo": "OPERARIO ALMACEN UNILEVER",
+      "turno": "3° TURNO",
+      "horas": 5.274,
+      "tareas": 5,
+      "cajas": 550.0,
+      "cajas_sueltas": 550.0,
+      "pallets": 0.0,
+      "unidades_productivas": 550.0,
+      "volumen_m3": 4.031,
+      "peso_tn": 1.801,
+      "ubicaciones": 69.0,
+      "detalle": 74.0,
+      "t_std_min": 307.95,
+      "t_real_min": 316.42,
+      "efic": 97.3
+    },
+    {
+      "usuario": "AADRIANOM",
+      "dia": "2026-12-06",
+      "cargo": "(SIN CARGO)",
+      "turno": "3° TURNO",
+      "horas": 5.261,
+      "tareas": 9,
+      "cajas": 841.0,
+      "cajas_sueltas": 841.0,
+      "pallets": 0.0,
+      "unidades_productivas": 841.0,
+      "volumen_m3": 10.454,
+      "peso_tn": 5.043,
+      "ubicaciones": 74.0,
+      "detalle": 78.0,
+      "t_std_min": 378.47,
+      "t_real_min": 315.65,
+      "efic": 119.9
     },
     {
       "usuario": "JESPINOZAH",
@@ -1114,9 +1209,9 @@
       "peso_tn": 3.883,
       "ubicaciones": 68.0,
       "detalle": 68.0,
-      "t_std_min": 378.77,
+      "t_std_min": 379.73,
       "t_real_min": 314.1,
-      "efic": 120.6
+      "efic": 120.9
     },
     {
       "usuario": "CVIGOD",
@@ -1126,16 +1221,16 @@
       "horas": 5.19,
       "tareas": 9,
       "cajas": 1235.0,
-      "cajas_sueltas": 438.0,
-      "pallets": 6.0,
-      "unidades_productivas": 444.0,
+      "cajas_sueltas": 933.0,
+      "pallets": 4.0,
+      "unidades_productivas": 937.0,
       "volumen_m3": 8.552,
       "peso_tn": 3.576,
       "ubicaciones": 42.0,
       "detalle": 44.0,
-      "t_std_min": 289.63,
+      "t_std_min": 290.12,
       "t_real_min": 311.4,
-      "efic": 93.0
+      "efic": 93.2
     },
     {
       "usuario": "MCARILLO",
@@ -1152,7 +1247,7 @@
       "peso_tn": 1.995,
       "ubicaciones": 17.0,
       "detalle": 17.0,
-      "t_std_min": 160.84,
+      "t_std_min": 160.92,
       "t_real_min": 311.27,
       "efic": 51.7
     },
@@ -1171,9 +1266,9 @@
       "peso_tn": 3.675,
       "ubicaciones": 40.0,
       "detalle": 41.0,
-      "t_std_min": 261.7,
+      "t_std_min": 262.19,
       "t_real_min": 308.87,
-      "efic": 84.7
+      "efic": 84.9
     },
     {
       "usuario": "JVALDIVIAS",
@@ -1190,28 +1285,9 @@
       "peso_tn": 6.254,
       "ubicaciones": 49.0,
       "detalle": 51.0,
-      "t_std_min": 347.21,
+      "t_std_min": 347.75,
       "t_real_min": 306.98,
-      "efic": 113.1
-    },
-    {
-      "usuario": "JCHAVARRIM",
-      "dia": "2026-12-06",
-      "cargo": "OPERARIO ALMACEN UNILEVER",
-      "turno": "3° TURNO",
-      "horas": 5.042,
-      "tareas": 7,
-      "cajas": 844.0,
-      "cajas_sueltas": 844.0,
-      "pallets": 0.0,
-      "unidades_productivas": 844.0,
-      "volumen_m3": 10.361,
-      "peso_tn": 5.282,
-      "ubicaciones": 26.0,
-      "detalle": 26.0,
-      "t_std_min": 197.33,
-      "t_real_min": 302.53,
-      "efic": 65.2
+      "efic": 113.3
     },
     {
       "usuario": "AHUAMANP",
@@ -1228,9 +1304,9 @@
       "peso_tn": 3.446,
       "ubicaciones": 53.0,
       "detalle": 53.0,
-      "t_std_min": 275.01,
+      "t_std_min": 275.81,
       "t_real_min": 302.35,
-      "efic": 91.0
+      "efic": 91.2
     },
     {
       "usuario": "JCHILINGANOA",
@@ -1247,7 +1323,7 @@
       "peso_tn": 3.88,
       "ubicaciones": 12.0,
       "detalle": 12.0,
-      "t_std_min": 117.55,
+      "t_std_min": 117.62,
       "t_real_min": 301.45,
       "efic": 39.0
     },
@@ -1266,47 +1342,9 @@
       "peso_tn": 5.998,
       "ubicaciones": 45.0,
       "detalle": 45.0,
-      "t_std_min": 309.96,
+      "t_std_min": 310.49,
       "t_real_min": 297.43,
-      "efic": 104.2
-    },
-    {
-      "usuario": "AADRIANOM",
-      "dia": "2026-12-06",
-      "cargo": "(SIN CARGO)",
-      "turno": "3° TURNO",
-      "horas": 4.791,
-      "tareas": 8,
-      "cajas": 799.0,
-      "cajas_sueltas": 799.0,
-      "pallets": 0.0,
-      "unidades_productivas": 799.0,
-      "volumen_m3": 10.17,
-      "peso_tn": 4.885,
-      "ubicaciones": 69.0,
-      "detalle": 73.0,
-      "t_std_min": 348.65,
-      "t_real_min": 287.47,
-      "efic": 121.3
-    },
-    {
-      "usuario": "JBARRIENTOSA",
-      "dia": "2026-12-06",
-      "cargo": "OPERARIO ALMACEN UNILEVER",
-      "turno": "3° TURNO",
-      "horas": 4.785,
-      "tareas": 4,
-      "cajas": 514.0,
-      "cajas_sueltas": 514.0,
-      "pallets": 0.0,
-      "unidades_productivas": 514.0,
-      "volumen_m3": 3.634,
-      "peso_tn": 1.679,
-      "ubicaciones": 64.0,
-      "detalle": 69.0,
-      "t_std_min": 278.41,
-      "t_real_min": 287.08,
-      "efic": 97.0
+      "efic": 104.4
     },
     {
       "usuario": "JGARCIAV",
@@ -1323,9 +1361,9 @@
       "peso_tn": 7.18,
       "ubicaciones": 47.0,
       "detalle": 46.0,
-      "t_std_min": 337.35,
+      "t_std_min": 337.88,
       "t_real_min": 286.82,
-      "efic": 117.6
+      "efic": 117.8
     },
     {
       "usuario": "JCONTRERASC",
@@ -1342,9 +1380,9 @@
       "peso_tn": 2.614,
       "ubicaciones": 57.0,
       "detalle": 61.0,
-      "t_std_min": 259.32,
+      "t_std_min": 260.27,
       "t_real_min": 282.73,
-      "efic": 91.7
+      "efic": 92.1
     },
     {
       "usuario": "IDELGADOJ",
@@ -1361,9 +1399,9 @@
       "peso_tn": 6.569,
       "ubicaciones": 54.0,
       "detalle": 54.0,
-      "t_std_min": 441.68,
+      "t_std_min": 442.16,
       "t_real_min": 277.47,
-      "efic": 159.2
+      "efic": 159.4
     },
     {
       "usuario": "MICHPASA",
@@ -1373,16 +1411,16 @@
       "horas": 4.612,
       "tareas": 12,
       "cajas": 2078.0,
-      "cajas_sueltas": 986.0,
+      "cajas_sueltas": 1135.0,
       "pallets": 6.0,
-      "unidades_productivas": 992.0,
+      "unidades_productivas": 1141.0,
       "volumen_m3": 17.96,
       "peso_tn": 7.907,
       "ubicaciones": 72.0,
       "detalle": 74.0,
-      "t_std_min": 460.6,
+      "t_std_min": 461.5,
       "t_real_min": 276.75,
-      "efic": 166.4
+      "efic": 166.8
     },
     {
       "usuario": "CJAIMEH",
@@ -1399,9 +1437,9 @@
       "peso_tn": 20.555,
       "ubicaciones": 46.0,
       "detalle": 46.0,
-      "t_std_min": 765.97,
+      "t_std_min": 765.53,
       "t_real_min": 276.25,
-      "efic": 277.3
+      "efic": 277.1
     },
     {
       "usuario": "CSEMPERT",
@@ -1418,9 +1456,9 @@
       "peso_tn": 4.257,
       "ubicaciones": 32.0,
       "detalle": 32.0,
-      "t_std_min": 237.5,
+      "t_std_min": 237.85,
       "t_real_min": 271.82,
-      "efic": 87.4
+      "efic": 87.5
     },
     {
       "usuario": "MBELLIDOO",
@@ -1437,28 +1475,9 @@
       "peso_tn": 3.587,
       "ubicaciones": 61.0,
       "detalle": 81.0,
-      "t_std_min": 308.25,
+      "t_std_min": 309.18,
       "t_real_min": 267.2,
-      "efic": 115.4
-    },
-    {
-      "usuario": "IDELGADOJ",
-      "dia": "2026-12-06",
-      "cargo": "OPERARIO ALMACEN UNILEVER",
-      "turno": "3° TURNO",
-      "horas": 4.412,
-      "tareas": 7,
-      "cajas": 727.0,
-      "cajas_sueltas": 543.0,
-      "pallets": 3.0,
-      "unidades_productivas": 546.0,
-      "volumen_m3": 6.653,
-      "peso_tn": 3.037,
-      "ubicaciones": 57.0,
-      "detalle": 61.0,
-      "t_std_min": 295.15,
-      "t_real_min": 264.73,
-      "efic": 111.5
+      "efic": 115.7
     },
     {
       "usuario": "MBELLIDOO",
@@ -1475,9 +1494,9 @@
       "peso_tn": 4.082,
       "ubicaciones": 38.0,
       "detalle": 42.0,
-      "t_std_min": 241.48,
+      "t_std_min": 241.98,
       "t_real_min": 263.33,
-      "efic": 91.7
+      "efic": 91.9
     },
     {
       "usuario": "EGUTIERREZA",
@@ -1513,9 +1532,9 @@
       "peso_tn": 4.383,
       "ubicaciones": 36.0,
       "detalle": 40.0,
-      "t_std_min": 214.15,
+      "t_std_min": 214.64,
       "t_real_min": 262.15,
-      "efic": 81.7
+      "efic": 81.9
     },
     {
       "usuario": "LQUEVEDOR",
@@ -1532,9 +1551,9 @@
       "peso_tn": 3.915,
       "ubicaciones": 26.0,
       "detalle": 30.0,
-      "t_std_min": 181.62,
+      "t_std_min": 181.92,
       "t_real_min": 261.03,
-      "efic": 69.6
+      "efic": 69.7
     },
     {
       "usuario": "JESPINOZAH",
@@ -1551,9 +1570,9 @@
       "peso_tn": 3.246,
       "ubicaciones": 56.0,
       "detalle": 76.0,
-      "t_std_min": 280.6,
+      "t_std_min": 281.47,
       "t_real_min": 255.77,
-      "efic": 109.7
+      "efic": 110.0
     },
     {
       "usuario": "JBARRIENTOSA",
@@ -1570,9 +1589,9 @@
       "peso_tn": 2.38,
       "ubicaciones": 48.0,
       "detalle": 49.0,
-      "t_std_min": 276.5,
+      "t_std_min": 277.17,
       "t_real_min": 255.63,
-      "efic": 108.2
+      "efic": 108.4
     },
     {
       "usuario": "IDELGADOJ",
@@ -1589,9 +1608,9 @@
       "peso_tn": 5.133,
       "ubicaciones": 40.0,
       "detalle": 39.0,
-      "t_std_min": 273.41,
+      "t_std_min": 273.89,
       "t_real_min": 255.05,
-      "efic": 107.2
+      "efic": 107.4
     },
     {
       "usuario": "LQUEVEDOR",
@@ -1608,7 +1627,7 @@
       "peso_tn": 4.852,
       "ubicaciones": 28.0,
       "detalle": 29.0,
-      "t_std_min": 247.42,
+      "t_std_min": 247.61,
       "t_real_min": 254.4,
       "efic": 97.3
     },
@@ -1627,9 +1646,9 @@
       "peso_tn": 3.908,
       "ubicaciones": 73.0,
       "detalle": 102.0,
-      "t_std_min": 394.54,
+      "t_std_min": 395.64,
       "t_real_min": 252.97,
-      "efic": 156.0
+      "efic": 156.4
     },
     {
       "usuario": "MHUAMANI",
@@ -1646,9 +1665,9 @@
       "peso_tn": 3.242,
       "ubicaciones": 41.0,
       "detalle": 75.0,
-      "t_std_min": 239.6,
+      "t_std_min": 240.16,
       "t_real_min": 251.8,
-      "efic": 95.2
+      "efic": 95.4
     },
     {
       "usuario": "JGARCIAV",
@@ -1665,9 +1684,9 @@
       "peso_tn": 2.846,
       "ubicaciones": 67.0,
       "detalle": 110.0,
-      "t_std_min": 355.32,
+      "t_std_min": 356.32,
       "t_real_min": 249.17,
-      "efic": 142.6
+      "efic": 143.0
     },
     {
       "usuario": "CSEMPERT",
@@ -1684,9 +1703,9 @@
       "peso_tn": 3.79,
       "ubicaciones": 50.0,
       "detalle": 64.0,
-      "t_std_min": 265.22,
+      "t_std_min": 265.98,
       "t_real_min": 244.27,
-      "efic": 108.6
+      "efic": 108.9
     },
     {
       "usuario": "JGARCIAV",
@@ -1703,9 +1722,9 @@
       "peso_tn": 4.336,
       "ubicaciones": 65.0,
       "detalle": 81.0,
-      "t_std_min": 327.32,
+      "t_std_min": 328.34,
       "t_real_min": 244.02,
-      "efic": 134.1
+      "efic": 134.6
     },
     {
       "usuario": "LQUEVEDOR",
@@ -1722,9 +1741,9 @@
       "peso_tn": 1.879,
       "ubicaciones": 51.0,
       "detalle": 57.0,
-      "t_std_min": 243.32,
+      "t_std_min": 244.14,
       "t_real_min": 239.2,
-      "efic": 101.7
+      "efic": 102.1
     },
     {
       "usuario": "JCONTRERASC",
@@ -1741,9 +1760,9 @@
       "peso_tn": 3.856,
       "ubicaciones": 62.0,
       "detalle": 66.0,
-      "t_std_min": 326.13,
+      "t_std_min": 327.05,
       "t_real_min": 238.85,
-      "efic": 136.5
+      "efic": 136.9
     },
     {
       "usuario": "YCAJOR",
@@ -1760,9 +1779,9 @@
       "peso_tn": 1.324,
       "ubicaciones": 17.0,
       "detalle": 17.0,
-      "t_std_min": 100.78,
+      "t_std_min": 101.02,
       "t_real_min": 233.82,
-      "efic": 43.1
+      "efic": 43.2
     },
     {
       "usuario": "JBARRIENTOSA",
@@ -1779,9 +1798,9 @@
       "peso_tn": 3.253,
       "ubicaciones": 39.0,
       "detalle": 59.0,
-      "t_std_min": 203.64,
+      "t_std_min": 204.23,
       "t_real_min": 230.58,
-      "efic": 88.3
+      "efic": 88.6
     },
     {
       "usuario": "JESPINOZAH",
@@ -1798,28 +1817,9 @@
       "peso_tn": 5.469,
       "ubicaciones": 38.0,
       "detalle": 39.0,
-      "t_std_min": 290.43,
+      "t_std_min": 290.81,
       "t_real_min": 229.07,
-      "efic": 126.8
-    },
-    {
-      "usuario": "JSULCAS",
-      "dia": "2026-12-06",
-      "cargo": "OPERARIO ALMACEN UNILEVER",
-      "turno": "3° TURNO",
-      "horas": 3.781,
-      "tareas": 6,
-      "cajas": 504.0,
-      "cajas_sueltas": 419.0,
-      "pallets": 1.0,
-      "unidades_productivas": 420.0,
-      "volumen_m3": 4.396,
-      "peso_tn": 2.076,
-      "ubicaciones": 66.0,
-      "detalle": 76.0,
-      "t_std_min": 304.44,
-      "t_real_min": 226.87,
-      "efic": 134.2
+      "efic": 127.0
     },
     {
       "usuario": "MCARILLO",
@@ -1836,9 +1836,9 @@
       "peso_tn": 0.408,
       "ubicaciones": 48.0,
       "detalle": 114.0,
-      "t_std_min": 181.7,
+      "t_std_min": 182.57,
       "t_real_min": 225.68,
-      "efic": 80.5
+      "efic": 80.9
     },
     {
       "usuario": "JSULCAS",
@@ -1855,9 +1855,9 @@
       "peso_tn": 1.787,
       "ubicaciones": 27.0,
       "detalle": 27.0,
-      "t_std_min": 171.76,
+      "t_std_min": 172.08,
       "t_real_min": 225.0,
-      "efic": 76.3
+      "efic": 76.5
     },
     {
       "usuario": "JSULCAS",
@@ -1874,9 +1874,9 @@
       "peso_tn": 1.512,
       "ubicaciones": 39.0,
       "detalle": 42.0,
-      "t_std_min": 200.34,
+      "t_std_min": 200.93,
       "t_real_min": 222.43,
-      "efic": 90.1
+      "efic": 90.3
     },
     {
       "usuario": "WTASAYCOG",
@@ -1893,9 +1893,9 @@
       "peso_tn": 2.638,
       "ubicaciones": 27.0,
       "detalle": 26.0,
-      "t_std_min": 148.82,
+      "t_std_min": 149.22,
       "t_real_min": 212.45,
-      "efic": 70.0
+      "efic": 70.2
     },
     {
       "usuario": "EGUTIERREZA",
@@ -1912,9 +1912,9 @@
       "peso_tn": 17.138,
       "ubicaciones": 38.0,
       "detalle": 39.0,
-      "t_std_min": 626.24,
+      "t_std_min": 625.86,
       "t_real_min": 212.3,
-      "efic": 295.0
+      "efic": 294.8
     },
     {
       "usuario": "CJAIMEH",
@@ -1931,9 +1931,9 @@
       "peso_tn": 20.078,
       "ubicaciones": 28.0,
       "detalle": 28.0,
-      "t_std_min": 512.17,
+      "t_std_min": 511.8,
       "t_real_min": 211.07,
-      "efic": 242.7
+      "efic": 242.5
     },
     {
       "usuario": "CSEMPERT",
@@ -1950,7 +1950,7 @@
       "peso_tn": 3.437,
       "ubicaciones": 13.0,
       "detalle": 13.0,
-      "t_std_min": 140.26,
+      "t_std_min": 140.3,
       "t_real_min": 206.65,
       "efic": 67.9
     },
@@ -1962,16 +1962,16 @@
       "horas": 3.43,
       "tareas": 14,
       "cajas": 3442.0,
-      "cajas_sueltas": 586.0,
+      "cajas_sueltas": 1087.0,
       "pallets": 15.0,
-      "unidades_productivas": 601.0,
+      "unidades_productivas": 1102.0,
       "volumen_m3": 24.588,
       "peso_tn": 9.515,
       "ubicaciones": 38.0,
       "detalle": 38.0,
-      "t_std_min": 433.29,
+      "t_std_min": 433.32,
       "t_real_min": 205.8,
-      "efic": 210.5
+      "efic": 210.6
     },
     {
       "usuario": "AMIRANDAT",
@@ -1982,15 +1982,15 @@
       "tareas": 12,
       "cajas": 2954.0,
       "cajas_sueltas": 694.0,
-      "pallets": 10.0,
-      "unidades_productivas": 704.0,
+      "pallets": 12.0,
+      "unidades_productivas": 706.0,
       "volumen_m3": 21.132,
       "peso_tn": 8.996,
       "ubicaciones": 64.0,
       "detalle": 65.0,
-      "t_std_min": 476.52,
+      "t_std_min": 477.15,
       "t_real_min": 205.53,
-      "efic": 231.8
+      "efic": 232.2
     },
     {
       "usuario": "CJAIMEH",
@@ -2007,9 +2007,9 @@
       "peso_tn": 13.83,
       "ubicaciones": 26.0,
       "detalle": 30.0,
-      "t_std_min": 465.78,
+      "t_std_min": 465.48,
       "t_real_min": 203.83,
-      "efic": 228.5
+      "efic": 228.4
     },
     {
       "usuario": "EGUTIERREZA",
@@ -2026,28 +2026,28 @@
       "peso_tn": 7.14,
       "ubicaciones": 52.0,
       "detalle": 55.0,
-      "t_std_min": 325.89,
+      "t_std_min": 326.57,
       "t_real_min": 191.57,
-      "efic": 170.1
+      "efic": 170.5
     },
     {
       "usuario": "JBOCANEG",
       "dia": "2026-12-06",
       "cargo": "OPERARIO ALMACEN UNILEVER",
       "turno": "3° TURNO",
-      "horas": 2.92,
-      "tareas": 12,
-      "cajas": 1777.0,
-      "cajas_sueltas": 482.0,
-      "pallets": 10.0,
-      "unidades_productivas": 492.0,
-      "volumen_m3": 21.094,
-      "peso_tn": 9.93,
-      "ubicaciones": 47.0,
-      "detalle": 48.0,
-      "t_std_min": 362.46,
-      "t_real_min": 175.18,
-      "efic": 206.9
+      "horas": 3.046,
+      "tareas": 14,
+      "cajas": 1936.0,
+      "cajas_sueltas": 534.0,
+      "pallets": 11.0,
+      "unidades_productivas": 545.0,
+      "volumen_m3": 23.235,
+      "peso_tn": 10.869,
+      "ubicaciones": 49.0,
+      "detalle": 50.0,
+      "t_std_min": 397.16,
+      "t_real_min": 182.78,
+      "efic": 217.3
     },
     {
       "usuario": "KYAURIO",
@@ -2064,9 +2064,9 @@
       "peso_tn": 1.577,
       "ubicaciones": 38.0,
       "detalle": 37.0,
-      "t_std_min": 173.12,
+      "t_std_min": 173.74,
       "t_real_min": 163.28,
-      "efic": 106.0
+      "efic": 106.4
     },
     {
       "usuario": "MCARILLO",
@@ -2083,9 +2083,9 @@
       "peso_tn": 1.453,
       "ubicaciones": 12.0,
       "detalle": 12.0,
-      "t_std_min": 79.75,
+      "t_std_min": 79.91,
       "t_real_min": 162.45,
-      "efic": 49.1
+      "efic": 49.2
     },
     {
       "usuario": "CSEMPERT",
@@ -2102,9 +2102,9 @@
       "peso_tn": 3.138,
       "ubicaciones": 50.0,
       "detalle": 87.0,
-      "t_std_min": 234.38,
+      "t_std_min": 235.2,
       "t_real_min": 161.3,
-      "efic": 145.3
+      "efic": 145.8
     },
     {
       "usuario": "GBAUTISTAT",
@@ -2121,7 +2121,7 @@
       "peso_tn": 0.43,
       "ubicaciones": 4.0,
       "detalle": 3.0,
-      "t_std_min": 45.31,
+      "t_std_min": 45.32,
       "t_real_min": 160.25,
       "efic": 28.3
     },
@@ -2140,9 +2140,9 @@
       "peso_tn": 2.845,
       "ubicaciones": 49.0,
       "detalle": 52.0,
-      "t_std_min": 262.76,
+      "t_std_min": 263.49,
       "t_real_min": 146.83,
-      "efic": 178.9
+      "efic": 179.4
     },
     {
       "usuario": "WTASAYCOG",
@@ -2159,9 +2159,9 @@
       "peso_tn": 0.104,
       "ubicaciones": 19.0,
       "detalle": 19.0,
-      "t_std_min": 76.48,
+      "t_std_min": 76.82,
       "t_real_min": 146.15,
-      "efic": 52.3
+      "efic": 52.6
     },
     {
       "usuario": "MCARILLO",
@@ -2178,9 +2178,9 @@
       "peso_tn": 1.421,
       "ubicaciones": 16.0,
       "detalle": 16.0,
-      "t_std_min": 113.84,
+      "t_std_min": 114.02,
       "t_real_min": 143.68,
-      "efic": 79.2
+      "efic": 79.4
     },
     {
       "usuario": "AMIRANDAT",
@@ -2197,9 +2197,9 @@
       "peso_tn": 24.811,
       "ubicaciones": 37.0,
       "detalle": 37.0,
-      "t_std_min": 556.14,
+      "t_std_min": 555.96,
       "t_real_min": 140.17,
-      "efic": 396.8
+      "efic": 396.6
     },
     {
       "usuario": "NCAMACHOJ",
@@ -2216,9 +2216,9 @@
       "peso_tn": 2.577,
       "ubicaciones": 50.0,
       "detalle": 49.0,
-      "t_std_min": 227.44,
+      "t_std_min": 228.26,
       "t_real_min": 138.48,
-      "efic": 164.2
+      "efic": 164.8
     },
     {
       "usuario": "GBAUTISTAT",
@@ -2235,9 +2235,9 @@
       "peso_tn": 2.409,
       "ubicaciones": 18.0,
       "detalle": 18.0,
-      "t_std_min": 164.62,
+      "t_std_min": 164.71,
       "t_real_min": 136.27,
-      "efic": 120.8
+      "efic": 120.9
     },
     {
       "usuario": "NCAMACHOJ",
@@ -2254,9 +2254,9 @@
       "peso_tn": 1.56,
       "ubicaciones": 16.0,
       "detalle": 16.0,
-      "t_std_min": 128.65,
+      "t_std_min": 128.82,
       "t_real_min": 134.03,
-      "efic": 96.0
+      "efic": 96.1
     },
     {
       "usuario": "ACARRIONA",
@@ -2273,9 +2273,9 @@
       "peso_tn": 2.369,
       "ubicaciones": 15.0,
       "detalle": 15.0,
-      "t_std_min": 106.55,
+      "t_std_min": 106.73,
       "t_real_min": 128.57,
-      "efic": 82.9
+      "efic": 83.0
     },
     {
       "usuario": "JVEGAR",
@@ -2292,9 +2292,9 @@
       "peso_tn": 2.259,
       "ubicaciones": 16.0,
       "detalle": 16.0,
-      "t_std_min": 151.78,
+      "t_std_min": 151.88,
       "t_real_min": 120.47,
-      "efic": 126.0
+      "efic": 126.1
     },
     {
       "usuario": "GBAUTISTAT",
@@ -2311,9 +2311,9 @@
       "peso_tn": 1.908,
       "ubicaciones": 13.0,
       "detalle": 13.0,
-      "t_std_min": 82.57,
+      "t_std_min": 82.73,
       "t_real_min": 119.38,
-      "efic": 69.2
+      "efic": 69.3
     },
     {
       "usuario": "GBAUTISTAT",
@@ -2330,7 +2330,7 @@
       "peso_tn": 7.162,
       "ubicaciones": 17.0,
       "detalle": 18.0,
-      "t_std_min": 192.85,
+      "t_std_min": 192.9,
       "t_real_min": 119.22,
       "efic": 161.8
     },
@@ -2349,9 +2349,9 @@
       "peso_tn": 8.474,
       "ubicaciones": 44.0,
       "detalle": 44.0,
-      "t_std_min": 350.69,
+      "t_std_min": 351.1,
       "t_real_min": 116.52,
-      "efic": 301.0
+      "efic": 301.3
     },
     {
       "usuario": "DVILLALOBOSM",
@@ -2368,9 +2368,9 @@
       "peso_tn": 1.428,
       "ubicaciones": 14.0,
       "detalle": 13.0,
-      "t_std_min": 83.48,
+      "t_std_min": 83.67,
       "t_real_min": 115.67,
-      "efic": 72.2
+      "efic": 72.3
     },
     {
       "usuario": "WTASAYCOG",
@@ -2387,9 +2387,9 @@
       "peso_tn": 1.695,
       "ubicaciones": 23.0,
       "detalle": 23.0,
-      "t_std_min": 135.07,
+      "t_std_min": 135.39,
       "t_real_min": 110.9,
-      "efic": 121.8
+      "efic": 122.1
     },
     {
       "usuario": "AMIRANDAT",
@@ -2406,9 +2406,9 @@
       "peso_tn": 1.521,
       "ubicaciones": 16.0,
       "detalle": 15.0,
-      "t_std_min": 87.82,
+      "t_std_min": 88.05,
       "t_real_min": 109.88,
-      "efic": 79.9
+      "efic": 80.1
     },
     {
       "usuario": "JVALDIVIAS",
@@ -2425,9 +2425,9 @@
       "peso_tn": 1.069,
       "ubicaciones": 20.0,
       "detalle": 20.0,
-      "t_std_min": 86.0,
+      "t_std_min": 86.34,
       "t_real_min": 106.25,
-      "efic": 80.9
+      "efic": 81.3
     },
     {
       "usuario": "AHUAMANP",
@@ -2444,9 +2444,9 @@
       "peso_tn": 0.91,
       "ubicaciones": 16.0,
       "detalle": 18.0,
-      "t_std_min": 72.4,
+      "t_std_min": 72.67,
       "t_real_min": 101.32,
-      "efic": 71.5
+      "efic": 71.7
     },
     {
       "usuario": "SSALAZARC",
@@ -2463,9 +2463,9 @@
       "peso_tn": 1.201,
       "ubicaciones": 15.0,
       "detalle": 19.0,
-      "t_std_min": 77.81,
+      "t_std_min": 78.04,
       "t_real_min": 96.83,
-      "efic": 80.4
+      "efic": 80.6
     },
     {
       "usuario": "MICHPASA",
@@ -2482,9 +2482,9 @@
       "peso_tn": 0.493,
       "ubicaciones": 5.0,
       "detalle": 5.0,
-      "t_std_min": 30.02,
+      "t_std_min": 30.09,
       "t_real_min": 89.78,
-      "efic": 33.4
+      "efic": 33.5
     },
     {
       "usuario": "MLAZONM",
@@ -2501,9 +2501,9 @@
       "peso_tn": 1.235,
       "ubicaciones": 11.0,
       "detalle": 11.0,
-      "t_std_min": 70.44,
+      "t_std_min": 70.58,
       "t_real_min": 89.05,
-      "efic": 79.1
+      "efic": 79.3
     },
     {
       "usuario": "DVILLALOBOSM",
@@ -2520,9 +2520,9 @@
       "peso_tn": 0.901,
       "ubicaciones": 13.0,
       "detalle": 13.0,
-      "t_std_min": 65.94,
+      "t_std_min": 66.13,
       "t_real_min": 87.55,
-      "efic": 75.3
+      "efic": 75.5
     },
     {
       "usuario": "CVIGOD",
@@ -2558,9 +2558,9 @@
       "peso_tn": 0.236,
       "ubicaciones": 15.0,
       "detalle": 16.0,
-      "t_std_min": 67.07,
+      "t_std_min": 67.32,
       "t_real_min": 74.08,
-      "efic": 90.5
+      "efic": 90.9
     },
     {
       "usuario": "JBOCANEG",
@@ -2577,9 +2577,9 @@
       "peso_tn": 1.652,
       "ubicaciones": 31.0,
       "detalle": 33.0,
-      "t_std_min": 175.6,
+      "t_std_min": 176.05,
       "t_real_min": 73.03,
-      "efic": 240.4
+      "efic": 241.1
     },
     {
       "usuario": "JBOCANEG",
@@ -2596,9 +2596,9 @@
       "peso_tn": 1.031,
       "ubicaciones": 24.0,
       "detalle": 24.0,
-      "t_std_min": 113.56,
+      "t_std_min": 113.95,
       "t_real_min": 47.3,
-      "efic": 240.1
+      "efic": 240.9
     },
     {
       "usuario": "KYAURIO",
@@ -2615,9 +2615,9 @@
       "peso_tn": 0.676,
       "ubicaciones": 4.0,
       "detalle": 4.0,
-      "t_std_min": 29.36,
+      "t_std_min": 29.4,
       "t_real_min": 40.77,
-      "efic": 72.0
+      "efic": 72.1
     },
     {
       "usuario": "NCAMACHOJ",
@@ -2634,9 +2634,9 @@
       "peso_tn": 0.841,
       "ubicaciones": 10.0,
       "detalle": 10.0,
-      "t_std_min": 54.07,
+      "t_std_min": 54.21,
       "t_real_min": 37.32,
-      "efic": 144.9
+      "efic": 145.3
     },
     {
       "usuario": "YCASO",
@@ -2653,9 +2653,9 @@
       "peso_tn": 0.469,
       "ubicaciones": 4.0,
       "detalle": 5.0,
-      "t_std_min": 30.63,
+      "t_std_min": 30.67,
       "t_real_min": 32.92,
-      "efic": 93.0
+      "efic": 93.2
     },
     {
       "usuario": "GBAUTISTAT",
@@ -2672,7 +2672,7 @@
       "peso_tn": 0.922,
       "ubicaciones": 4.0,
       "detalle": 4.0,
-      "t_std_min": 51.64,
+      "t_std_min": 51.63,
       "t_real_min": 18.6,
       "efic": 277.6
     },
@@ -2691,9 +2691,9 @@
       "peso_tn": 0.764,
       "ubicaciones": 1.0,
       "detalle": 1.0,
-      "t_std_min": 23.82,
+      "t_std_min": 23.79,
       "t_real_min": 1.88,
-      "efic": 1264.8
+      "efic": 1263.3
     },
     {
       "usuario": "DRIVERAZ",
@@ -2710,9 +2710,9 @@
       "peso_tn": 0.002,
       "ubicaciones": 1.0,
       "detalle": 1.0,
-      "t_std_min": 13.3,
+      "t_std_min": 13.31,
       "t_real_min": 1.52,
-      "efic": 877.2
+      "efic": 877.5
     }
   ]
 }
